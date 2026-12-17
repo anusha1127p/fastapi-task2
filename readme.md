@@ -11,3 +11,4 @@ python -m pytest --cov=. -v
 - POST /webhooks/customer-events - Validates HMAC-SHA256 signature
 - GET /login - Redirects to GitHub OAuth
 - GET /callback - Exchanges code for token, prints username
+Task 2 completed.
